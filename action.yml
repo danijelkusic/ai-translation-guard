@@ -1,0 +1,17 @@
+name: AI Translation Guard
+description: Compare one source file with its translation offline
+inputs:
+  source:
+    description: Original UTF-8 file
+    required: true
+  target:
+    description: Translated UTF-8 file
+    required: true
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        GUARD_SOURCE: ${{ inputs.source }}
+        GUARD_TARGET: ${{ inputs.target }}
+      run: node "$GITHUB_ACTION_PATH/cli.js" "$GUARD_SOURCE" "$GUARD_TARGET" > /dev/null

@@ -1,0 +1,27 @@
+{
+  "name": "ai-translation-guard",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Check translated text for changes in measurements, codes, placeholders, links and markup.",
+  "license": "AGPL-3.0-only",
+  "author": "Danijel Kusić",
+  "repository": "github:danijelkusic/ai-translation-guard",
+  "engines": {
+    "node": ">=22"
+  },
+  "exports": "./index.js",
+  "types": "./index.d.ts",
+  "bin": {
+    "ai-translation-guard": "./cli.js"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "cli.js",
+    "NOTICE",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  }
+}
